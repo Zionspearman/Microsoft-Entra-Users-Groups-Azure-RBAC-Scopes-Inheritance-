@@ -1,7 +1,7 @@
 # Microsoft Entra Users & Groups + Azure RBAC (Scopes & Inheritance)
 
 This repository supports my lab walkthrough on managing identities in Microsoft Entra ID and granting access to Azure resources using Azure RBAC.  
-📺 Watch the lab video on YouTube: (add your link)
+📺 Watch the lab video on YouTube: https://youtu.be/HxdB70a84iI
 
 ---
 
